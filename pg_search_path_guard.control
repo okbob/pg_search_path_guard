@@ -1,0 +1,5 @@
+# simple extension
+comment = 'protection against unsafe search_path setting'
+default_version = '1.0'
+module_pathname = '$libdir/pg_search_path_guard'
+relocatable = true

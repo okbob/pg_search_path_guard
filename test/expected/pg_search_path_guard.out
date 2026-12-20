@@ -1,0 +1,8 @@
+LOAD 'pg_search_path_guard';
+SET SEARCH_PATH TO public, pg_catalog;
+WARNING:  insecure "search_path" setting detected
+HINT:  The "pg_catalog" is not the first entry in "search_path".
+-- should to fail
+SELECT 1 + 1;
+ERROR:  insecure "search_path" setting detected
+HINT:  The "pg_catalog" is not the first entry in "search_path".
